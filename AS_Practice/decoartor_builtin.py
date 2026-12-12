@@ -15,3 +15,8 @@ class Student:
     @property
     def marks(self):
         return self._marks
+    
+Student(85).marks    
+
+
+# Output: 

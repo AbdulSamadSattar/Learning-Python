@@ -843,9 +843,15 @@ print(a)
 a = ('a', 'b', 'c', [1, 2, 3, 4], {'key': 'value',"Hello":"World!"}, True, 3.25)
 del a[1]
 ```
-
+    ---------------------------------------------------------------------------
+TypeError                                 Traceback (most recent call last)
+Cell In[21], line 2
+      1 a = ('a', 'b', 'c', [1, 2, 3, 4], {'key': 'value',"Hello":"World!"}, True, 3.25)
+----> 2 del a[1]
+TypeError: 'tuple' object doesn't support item deletion
 
 ```python
+
 del a
 ```
 
@@ -869,36 +875,37 @@ Set = {}
 myset = {1,2,3,4,5,1,2,3,4,5} # Set of numbers
 print(myset)
 ```
-
+    {1, 2, 3, 4, 5}
 
 ```python
 myset = {1,2,3,4,5,6}
 len(myset) #Length of the set
 ```
-
+    6
 
 ```python
 my_set = {1,1,2,2,3,4,5,5}
 print(my_set) # Duplicate elements are not allowed.
 ```
-
+    {1, 2, 3, 4, 5}
 
 ```python
 thisset = {"apple", "banana", "cherry", "apple"}
 print(thisset)
 ```
-
+    {'cherry', 'banana', 'apple'}
 
 ```python
 myset1 = {1.79,2.08,3.99,4.56,5.45} # Set of float numbers
 print(myset1)
 ```
-
+    {1.79, 2.08, 3.99, 4.56, 5.45}
 
 ```python
 myset3 = {10,20, "Hola", (11, 22, 32)} # Mixed datprintatypes
 print(myset3)
 ```
+    {(11, 22, 32), 10, 20, 'Hola'}
 
 # <li style="font-size:20pt;">Access Set Items</li>
 You can access items in a set by referring to an index or key, but you can loop through the set items using a for loop, or ask if a specified value is present, by using the in keyword.
@@ -908,7 +915,7 @@ You can access items in a set by referring to an index or key, but you can loop 
 x = {1, 2, 3, 4, 5,'cherry', 'banana', 'apple',(11, 22, 32), 10, 20, 'Hola'}
 print("banana" in x)
 ```
-
+    True
 
 ```python
 x = {1, 2, 3, 4, 5,'cherry', 'banana', 'apple',(11, 22, 32), 10, 20, 'Hola'}
@@ -929,7 +936,7 @@ x = {1, 2, 3, 4, 5,'cherry', 'banana', 'apple',(11, 22, 32), 10, 20, 'Hola'}
 x.remove(1)
 print(x)
 ```
-
+    {2, 3, 4, 5, 'Hola', 10, 'apple', 'cherry', 'banana', 20, (11, 22, 32)}
 
 ```python
 x = {1, 2, 3, 4, 5,'cherry', 'banana', 'apple',(11, 22, 32), 10, 20, 'Hola'}
