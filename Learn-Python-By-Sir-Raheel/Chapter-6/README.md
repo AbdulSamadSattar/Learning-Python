@@ -410,7 +410,7 @@ lst
 
 
 ```python
-mylist.pop(5) # Remove item at index location 8
+mylist.pop(5) # Remove item at index location 5
 mylist
 
 ```
@@ -833,6 +833,10 @@ a[1] = "Apple"
 a = tuple(a)
 print(a)
 ```
+
+    ('a', 'Apple', 'c', [1, 2, 3, 4], {'key': 'value', 'Hello': 'World!'}, True, 3.25)
+
+
 
 
 ```python
